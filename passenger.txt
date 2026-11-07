@@ -1,0 +1,9 @@
+Name;Passport;FlightID
+Ahmed;123123;AMM100
+Yousef;121011;AMM100
+Ibrahim;123154;SNG200
+Abdalfatah;123001;SNG200
+Acd;1234;A1
+Alaa;1221;A1
+Jamal;123077;AMM300
+Mohammad;124124;AMM300

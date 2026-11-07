@@ -1,0 +1,11 @@
+ID;State;Date;Time
+GGC;Arrival;19-12-2025;20:00
+AMM200;Arrival;20-12-2025;22:00
+AMM100;Arrival;20-12-2025;23:00
+SNG200;Departure;20-12-2025;23:50
+A2;Emergency;10-12-2025;10:00
+A1;Emergency;10-12-2025;11:00
+GNG120;Emergency;19-12-2025;20:50
+AMM300;Emergency;20-12-2025;23:55
+A3;Landed;1-12-2025;11:00
+GDG200;Emergency landed;19-12-2025;16:00
